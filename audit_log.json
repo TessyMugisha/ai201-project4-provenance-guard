@@ -1,0 +1,180 @@
+[
+  {
+    "content_id": "83306895-f973-4db9-b51c-6675c4a6d69e",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T03:57:51.136713+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "41018c72-741d-4537-a589-7ab684eb1a5c",
+    "creator_id": "test-user-2",
+    "timestamp": "2026-06-29T04:00:02.612452+00:00",
+    "attribution": "uncertain",
+    "confidence": 0.7656,
+    "combined_score": 0.6172,
+    "llm_score": 0.8,
+    "stylometric_score": 0.3429,
+    "status": "classified"
+  },
+  {
+    "content_id": "83306895-f973-4db9-b51c-6675c4a6d69e",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:01:35.515696+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "under_review",
+    "appeal_reasoning": "I wrote this myself from personal experience. I am a non-native English speaker and my writing may appear more formal than typical."
+  },
+  {
+    "content_id": "3990cbca-09cc-414f-bb46-845546d3e9cb",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:02:14.284273+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "4192ff56-2e69-413b-9708-04f00598161b",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:02:15.282107+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "7b15233a-8e28-4f14-937b-2f9d81af87c9",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:02:16.293564+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "d2913565-c531-4dd8-9dac-06d6efeb6442",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:02:17.304046+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "8e9a53d9-50b5-4b63-9f54-7f2d31a836c5",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:02:18.228895+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "d8be4c83-365d-4afc-873f-ed2546500007",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:02:19.067171+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "eeba4cd0-4042-4b14-82ff-4b0565258d39",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:02:20.505560+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "6128607b-3a1a-44fe-a5f6-11b3ef862f1c",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:02:21.972625+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "c97ca7e5-6709-45b0-82e5-240a5132f6f5",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:02:23.028545+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "15472228-1d2c-47a2-99a0-89aeffee282c",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:02:24.805499+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "1ca0708b-0b5f-49d5-8dc6-cb1ddfc2583f",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:23:11.089792+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "classified"
+  },
+  {
+    "content_id": "2b99497e-548a-4718-b3df-7930f9177b4e",
+    "creator_id": "test-user-2",
+    "timestamp": "2026-06-29T04:23:37.765880+00:00",
+    "attribution": "uncertain",
+    "confidence": 0.7656,
+    "combined_score": 0.6172,
+    "llm_score": 0.8,
+    "stylometric_score": 0.3429,
+    "status": "classified"
+  },
+  {
+    "content_id": "83306895-f973-4db9-b51c-6675c4a6d69e",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-29T04:24:05.832209+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.6636,
+    "combined_score": 0.3364,
+    "llm_score": 0.2,
+    "stylometric_score": 0.5411,
+    "status": "under_review",
+    "appeal_reasoning": "I wrote this myself from personal experience. I am a non-native English speaker and my writing may appear more formal than typical."
+  }
+]
